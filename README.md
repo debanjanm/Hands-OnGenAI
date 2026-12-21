@@ -10,8 +10,10 @@ Everything runs **offline by default** with a scripted stand-in model (`common/l
 |---|---|---|
 | `01_prompting` | Chat messages, system prompts, templates, zero-shot vs few-shot | Few-shot labels a 6-item set that zero-shot misses (scripted offline, reported live) |
 | `02_structured_output` | JSON, Pydantic schemas, parse-and-retry | A malformed reply is caught and repaired by one retry |
+| `03_docling` | Docling: document to structured object, tables, heading-based chunking | HTML policy converts to 3 chunks and 1 table (PDF cell optional: `DOCLING_PDF=1`) |
+| `04_langchain` | Prompt, chat model, parser, joined with `\|` | A chain runs offline on LangChain's fake model; `GENAI_LIVE=1` uses LM Studio |
 
-Planned next: RAG, Docling, agents and tool use, MCP servers, guardrails, evaluation, DSPy, LangChain. The existing `03-Agents/`, `04-Guardrails/`, `Docling/` notebooks, `nl2sql.*` and `uq.py` will move into those units.
+Planned next: RAG, agents and tool use, MCP servers, guardrails, evaluation, DSPy, LangChain. The existing `03-Agents/`, `04-Guardrails/`, `Docling/` notebooks, `nl2sql.*` and `uq.py` will move into those units.
 
 ## Setup
 
