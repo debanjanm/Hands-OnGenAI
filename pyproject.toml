@@ -1,5 +1,5 @@
 [project]
-name = "hands-onllmops"
+name = "hands-ongenai"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -11,4 +11,8 @@ dependencies = [
     "langchain-openai>=0.3.24",
     "python-dotenv>=1.1.0",
     "uqlm>=0.1.6",
+    "pydantic>=2",
+    "docling>=2.0",
+    "nbconvert>=7",
+    "ipykernel>=6",
 ]
